@@ -1,0 +1,103 @@
+{
+  "bot": "fels",
+  "date": "2026-11-29",
+  "dry_run": true,
+  "actions": [
+    "Marktfilter: SPY unter 200-Tage-Linie, keine neuen Kaeufe"
+  ],
+  "orders": [],
+  "candidates": [
+    {
+      "symbol": "AMGN",
+      "close": 474.75,
+      "atr": 10.68,
+      "stop": 458.73,
+      "target": 506.8,
+      "score": 0.43,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "MA",
+      "close": 667.22,
+      "atr": 12.88,
+      "stop": 647.9,
+      "target": 705.85,
+      "score": 0.35,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "V",
+      "close": 430.04,
+      "atr": 8.7,
+      "stop": 416.99,
+      "target": 456.15,
+      "score": 0.32,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "PGR",
+      "close": 239.02,
+      "atr": 4.67,
+      "stop": 232.02,
+      "target": 253.02,
+      "score": 0.26,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "JNJ",
+      "close": 275.62,
+      "atr": 5.62,
+      "stop": 267.18,
+      "target": 292.49,
+      "score": 0.24,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "CME",
+      "close": 313.43,
+      "atr": 5.94,
+      "stop": 304.51,
+      "target": 331.26,
+      "score": 0.16,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "AAPL",
+      "close": 358.57,
+      "atr": 7.65,
+      "stop": 347.1,
+      "target": 381.52,
+      "score": 0.15,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "SBUX",
+      "close": 108.8,
+      "atr": 2.96,
+      "stop": 104.36,
+      "target": 117.68,
+      "score": 0.11,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "LIN",
+      "close": 532.51,
+      "atr": 9.14,
+      "stop": 518.8,
+      "target": 559.94,
+      "score": 0.08,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "warnings": [],
+  "symbols_loaded": 81,
+  "symbols_fresh": 81,
+  "trades": [],
+  "spy_prev_close": 716.735,
+  "spy_close": 728.86,
+  "equity": 10000.0,
+  "cash_after_orders": 10000.0,
+  "drawdown_pct": 0.0,
+  "market_ok": false,
+  "positions": []
+}
