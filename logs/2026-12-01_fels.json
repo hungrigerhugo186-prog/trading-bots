@@ -1,0 +1,19 @@
+{
+  "bot": "fels",
+  "date": "2026-12-01",
+  "dry_run": false,
+  "actions": [],
+  "orders": [],
+  "candidates": [],
+  "warnings": [],
+  "symbols_loaded": 81,
+  "symbols_fresh": 0,
+  "trades": [],
+  "spy_prev_close": 728.86,
+  "spy_close": 732.13,
+  "equity": 10000.0,
+  "cash_after_orders": 10000.0,
+  "drawdown_pct": 0.0,
+  "market_ok": true,
+  "positions": []
+}

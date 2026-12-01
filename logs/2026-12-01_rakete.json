@@ -1,0 +1,36 @@
+{
+  "bot": "rakete",
+  "date": "2026-12-01",
+  "dry_run": false,
+  "starts": [],
+  "decisions": [
+    {
+      "time": "05:00",
+      "symbol": "-",
+      "action": "Kontrolle",
+      "reason": "Konto ist leer: keine offenen Positionen"
+    }
+  ],
+  "warnings": [],
+  "session": {
+    "open": "09:30:00",
+    "close": "16:00:00",
+    "range_end": "09:35:00",
+    "last_entry": "11:30:00",
+    "flatten": "15:50:00"
+  },
+  "flatten": {
+    "check_after_close": "05:00",
+    "positions_left": [],
+    "konto_leer": true
+  },
+  "equity_start": 10000.0,
+  "equity": 10000.0,
+  "pnl_day_usd": 0.0,
+  "pnl_day_pct": 0.0,
+  "peak_equity": 10000.0,
+  "notbremse": false,
+  "trades": [],
+  "dry_run_orders": [],
+  "tried": []
+}
