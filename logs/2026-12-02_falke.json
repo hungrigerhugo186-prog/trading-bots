@@ -2,8 +2,23 @@
   "bot": "falke",
   "date": "2026-12-02",
   "dry_run": false,
-  "starts": [],
-  "decisions": [],
+  "starts": [
+    "12:01:50"
+  ],
+  "decisions": [
+    {
+      "time": "15:50",
+      "symbol": "-",
+      "action": "Zwangsschluss",
+      "reason": "alle Orders stornieren, alle Positionen schliessen"
+    },
+    {
+      "time": "15:50",
+      "symbol": "-",
+      "action": "Kontrolle",
+      "reason": "Konto ist leer: keine Positionen, keine offenen Orders"
+    }
+  ],
   "warnings": [
     {
       "time": "11:54",
@@ -17,17 +32,10 @@
     "last_entry": "11:30:00",
     "flatten": "15:50:00"
   },
-  "flatten": {
-    "check_after_close": "11:54",
-    "positions_left": [
-      "LLY"
-    ],
-    "konto_leer": false
-  },
   "equity_start": 10000.0,
-  "equity": 9978.22,
-  "pnl_day_usd": -21.78,
-  "pnl_day_pct": -0.218,
+  "equity": 9972.22,
+  "pnl_day_usd": -27.78,
+  "pnl_day_pct": -0.278,
   "peak_equity": 10000.0,
   "notbremse": false,
   "trades": [
@@ -53,15 +61,24 @@
       "entry": 1419.67,
       "stop": 1403.63,
       "target": 1452.2,
-      "exit": null,
-      "exit_reason": null,
-      "pnl_usd": 0.0,
-      "r": 0.0,
-      "status": "offen",
+      "exit": 1408.29,
+      "exit_reason": "Zwangsschluss",
+      "pnl_usd": -11.38,
+      "r": -0.709,
+      "status": "geschlossen",
       "entry_time": "2026-12-02 14:46:07.533971+00:00",
-      "exit_time": null
+      "exit_time": "2026-12-02 20:50:29.825388+00:00"
     }
   ],
   "dry_run_orders": [],
-  "tried": []
+  "tried": [],
+  "flatten": {
+    "time": "15:50",
+    "dry_run": false,
+    "positions_left": [],
+    "open_orders_left": 0,
+    "konto_leer": true
+  },
+  "spy_prev_close": 739.16,
+  "spy_close": 740.04
 }
