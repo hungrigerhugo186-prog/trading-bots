@@ -1,0 +1,113 @@
+{
+  "bot": "fels",
+  "date": "2026-12-02",
+  "dry_run": false,
+  "actions": [],
+  "orders": [
+    {
+      "symbol": "TMO",
+      "qty": 1,
+      "limit": 700.99,
+      "stop": 671.48,
+      "target": 749.54,
+      "risk_usd": 26.02,
+      "crv": 2.0,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "DHR",
+      "qty": 6,
+      "limit": 230.83,
+      "stop": 221.77,
+      "target": 245.49,
+      "risk_usd": 47.44,
+      "crv": 2.0,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "TMO",
+      "close": 697.5,
+      "atr": 17.35,
+      "stop": 671.48,
+      "target": 749.54,
+      "score": 0.47,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "LLY",
+      "close": 1414.43,
+      "atr": 36.63,
+      "stop": 1359.49,
+      "target": 1524.32,
+      "score": 0.31,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "DHR",
+      "close": 229.68,
+      "atr": 5.27,
+      "stop": 221.77,
+      "target": 245.49,
+      "score": 0.29,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "CB",
+      "close": 376.61,
+      "atr": 5.84,
+      "stop": 367.85,
+      "target": 394.12,
+      "score": 0.21,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "SPGI",
+      "close": 468.31,
+      "atr": 9.86,
+      "stop": 453.51,
+      "target": 497.9,
+      "score": 0.21,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "PFE",
+      "close": 28.74,
+      "atr": 0.58,
+      "stop": 27.87,
+      "target": 30.49,
+      "score": 0.17,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "UNP",
+      "close": 303.92,
+      "atr": 6.08,
+      "stop": 294.8,
+      "target": 322.15,
+      "score": 0.16,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "WM",
+      "close": 244.97,
+      "atr": 3.78,
+      "stop": 239.29,
+      "target": 256.31,
+      "score": 0.13,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "warnings": [],
+  "symbols_loaded": 81,
+  "symbols_fresh": 80,
+  "trades": [],
+  "spy_prev_close": 739.16,
+  "spy_close": 739.24,
+  "equity": 10000.0,
+  "cash_after_orders": 7914.03,
+  "drawdown_pct": 0.0,
+  "market_ok": true,
+  "positions": []
+}

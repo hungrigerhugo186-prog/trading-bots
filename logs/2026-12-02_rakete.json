@@ -1,0 +1,68 @@
+{
+  "bot": "rakete",
+  "date": "2026-12-02",
+  "dry_run": false,
+  "starts": [],
+  "decisions": [],
+  "warnings": [
+    {
+      "time": "11:54",
+      "text": "NACH BOERSENSCHLUSS NOCH OFFEN: MDB, PINS"
+    }
+  ],
+  "session": {
+    "open": "09:30:00",
+    "close": "16:00:00",
+    "range_end": "09:35:00",
+    "last_entry": "11:30:00",
+    "flatten": "15:50:00"
+  },
+  "flatten": {
+    "check_after_close": "11:54",
+    "positions_left": [
+      "MDB",
+      "PINS"
+    ],
+    "konto_leer": false
+  },
+  "equity_start": 10000.0,
+  "equity": 9976.97,
+  "pnl_day_usd": -23.03,
+  "pnl_day_pct": -0.23,
+  "peak_equity": 10000.0,
+  "notbremse": false,
+  "trades": [
+    {
+      "symbol": "MDB",
+      "side": "short",
+      "qty": 4.0,
+      "entry": 280.0325,
+      "stop": 302.52,
+      "target": 233.91,
+      "exit": null,
+      "exit_reason": null,
+      "pnl_usd": -0.0,
+      "r": -0.0,
+      "status": "offen",
+      "entry_time": "2026-12-02 15:06:26.175925+00:00",
+      "exit_time": null
+    },
+    {
+      "symbol": "PINS",
+      "side": "long",
+      "qty": 178.0,
+      "entry": 21.9691,
+      "stop": 21.5,
+      "target": 23.18,
+      "exit": null,
+      "exit_reason": null,
+      "pnl_usd": 0.0,
+      "r": 0.0,
+      "status": "offen",
+      "entry_time": "2026-12-02 15:12:06.935824+00:00",
+      "exit_time": null
+    }
+  ],
+  "dry_run_orders": [],
+  "tried": []
+}
