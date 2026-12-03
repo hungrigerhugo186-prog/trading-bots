@@ -1,0 +1,39 @@
+{
+  "bot": "rakete",
+  "date": "2026-12-03",
+  "dry_run": false,
+  "starts": [
+    "10:20:42"
+  ],
+  "decisions": [
+    {
+      "time": "10:20",
+      "symbol": "-",
+      "action": "kein Trade",
+      "reason": "Bot wurde erst um 10:20 gestartet, die Eroeffnungsspanne (bis 09:35) ist verpasst - heute keine neuen Trades"
+    },
+    {
+      "time": "12:00",
+      "symbol": "-",
+      "action": "Lauf endet",
+      "reason": "planmaessig um 12:00, der naechste Job uebernimmt"
+    }
+  ],
+  "warnings": [],
+  "session": {
+    "open": "09:30:00",
+    "close": "16:00:00",
+    "range_end": "09:35:00",
+    "last_entry": "11:30:00",
+    "flatten": "15:50:00"
+  },
+  "equity_start": 9936.91,
+  "equity": 9936.91,
+  "pnl_day_usd": 0.0,
+  "pnl_day_pct": 0.0,
+  "peak_equity": 10000.0,
+  "notbremse": false,
+  "trades": [],
+  "dry_run_orders": [],
+  "tried": []
+}
