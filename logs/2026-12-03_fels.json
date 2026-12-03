@@ -1,0 +1,84 @@
+{
+  "bot": "fels",
+  "date": "2026-12-03",
+  "dry_run": false,
+  "actions": [],
+  "orders": [
+    {
+      "symbol": "ACN",
+      "qty": 3,
+      "limit": 250.92,
+      "stop": 234.81,
+      "target": 279.4,
+      "risk_usd": 44.59,
+      "crv": 2.0,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "LIN",
+      "qty": 3,
+      "limit": 530.74,
+      "stop": 514.19,
+      "target": 555.91,
+      "risk_usd": 41.72,
+      "crv": 2.0,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "ACN",
+      "close": 249.68,
+      "atr": 9.91,
+      "stop": 234.81,
+      "target": 279.4,
+      "score": 0.42,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "LIN",
+      "close": 528.1,
+      "atr": 9.27,
+      "stop": 514.19,
+      "target": 555.91,
+      "score": 0.05,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "TXN",
+      "close": 294.91,
+      "atr": 17.24,
+      "stop": 269.05,
+      "target": 346.62,
+      "score": -0.02,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "warnings": [
+    "DHR hat KEINEN Stop-Loss - bitte pruefen",
+    "TMO hat KEINEN Stop-Loss - bitte pruefen"
+  ],
+  "symbols_loaded": 81,
+  "symbols_fresh": 80,
+  "trades": [],
+  "spy_prev_close": 738.845,
+  "spy_close": 739.03,
+  "equity": 9987.65,
+  "cash_after_orders": 5577.88,
+  "drawdown_pct": 0.12,
+  "market_ok": true,
+  "positions": [
+    {
+      "symbol": "DHR",
+      "qty": 6.0,
+      "entry": 229.83,
+      "pl_usd": -8.7
+    },
+    {
+      "symbol": "TMO",
+      "qty": 1.0,
+      "entry": 698.15,
+      "pl_usd": -3.64
+    }
+  ]
+}

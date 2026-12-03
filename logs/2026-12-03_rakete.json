@@ -30,6 +30,12 @@
       "symbol": "-",
       "action": "Kontrolle",
       "reason": "Konto ist leer: keine Positionen, keine offenen Orders"
+    },
+    {
+      "time": "16:03",
+      "symbol": "-",
+      "action": "Kontrolle",
+      "reason": "Konto ist leer: keine offenen Positionen"
     }
   ],
   "warnings": [],
@@ -40,6 +46,11 @@
     "last_entry": "11:30:00",
     "flatten": "15:50:00"
   },
+  "flatten": {
+    "check_after_close": "16:03",
+    "positions_left": [],
+    "konto_leer": true
+  },
   "equity_start": 9936.91,
   "equity": 9936.91,
   "pnl_day_usd": 0.0,
@@ -48,14 +59,5 @@
   "notbremse": false,
   "trades": [],
   "dry_run_orders": [],
-  "tried": [],
-  "flatten": {
-    "time": "15:50",
-    "dry_run": false,
-    "positions_left": [],
-    "open_orders_left": 0,
-    "konto_leer": true
-  },
-  "spy_prev_close": 738.845,
-  "spy_close": 738.155
+  "tried": []
 }
