@@ -1,0 +1,38 @@
+{
+  "bot": "fels",
+  "date": "2026-12-04",
+  "dry_run": false,
+  "actions": [
+    "ACN: Kauf-Order von gestern nicht ausgefuehrt, storniert",
+    "LIN: Kauf-Order von gestern nicht ausgefuehrt, storniert"
+  ],
+  "orders": [],
+  "candidates": [],
+  "warnings": [
+    "DHR hat KEINEN Stop-Loss - bitte pruefen",
+    "TMO hat KEINEN Stop-Loss - bitte pruefen"
+  ],
+  "symbols_loaded": 81,
+  "symbols_fresh": 0,
+  "trades": [],
+  "spy_prev_close": 738.845,
+  "spy_close": 739.03,
+  "equity": 9993.17,
+  "cash_after_orders": 7922.86,
+  "drawdown_pct": 0.07,
+  "market_ok": true,
+  "positions": [
+    {
+      "symbol": "DHR",
+      "qty": 6.0,
+      "entry": 229.83,
+      "pl_usd": -4.98
+    },
+    {
+      "symbol": "TMO",
+      "qty": 1.0,
+      "entry": 698.15,
+      "pl_usd": -1.84
+    }
+  ]
+}
