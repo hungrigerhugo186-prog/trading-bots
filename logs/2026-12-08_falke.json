@@ -2,7 +2,9 @@
   "bot": "falke",
   "date": "2026-12-08",
   "dry_run": false,
-  "starts": [],
+  "starts": [
+    "18:48:44"
+  ],
   "decisions": [
     {
       "time": "02:11",
@@ -20,7 +22,7 @@
     "flatten": "15:50:00"
   },
   "flatten": {
-    "check_after_close": "02:11",
+    "check_after_close": "18:48",
     "positions_left": [],
     "konto_leer": true
   },
