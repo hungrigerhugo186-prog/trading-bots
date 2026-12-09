@@ -1,0 +1,37 @@
+{
+  "bot": "fels",
+  "date": "2026-12-09",
+  "dry_run": false,
+  "actions": [
+    "Marktfilter: SPY unter 200-Tage-Linie, keine neuen Kaeufe"
+  ],
+  "orders": [],
+  "candidates": [],
+  "warnings": [
+    "DHR hat KEINEN Stop-Loss - bitte pruefen",
+    "TMO hat KEINEN Stop-Loss - bitte pruefen"
+  ],
+  "symbols_loaded": 81,
+  "symbols_fresh": 0,
+  "trades": [],
+  "spy_prev_close": 721.09,
+  "spy_close": 724.57,
+  "equity": 10053.58,
+  "cash_after_orders": 7922.86,
+  "drawdown_pct": 0.0,
+  "market_ok": false,
+  "positions": [
+    {
+      "symbol": "DHR",
+      "qty": 6.0,
+      "entry": 229.83,
+      "pl_usd": 34.74
+    },
+    {
+      "symbol": "TMO",
+      "qty": 1.0,
+      "entry": 698.15,
+      "pl_usd": 18.85
+    }
+  ]
+}
