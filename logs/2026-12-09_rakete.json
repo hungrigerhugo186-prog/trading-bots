@@ -2,7 +2,9 @@
   "bot": "rakete",
   "date": "2026-12-09",
   "dry_run": false,
-  "starts": [],
+  "starts": [
+    "22:44:26"
+  ],
   "decisions": [
     {
       "time": "00:57",
@@ -20,7 +22,7 @@
     "flatten": "15:50:00"
   },
   "flatten": {
-    "check_after_close": "00:57",
+    "check_after_close": "22:44",
     "positions_left": [],
     "konto_leer": true
   },
