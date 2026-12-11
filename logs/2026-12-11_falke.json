@@ -2,13 +2,51 @@
   "bot": "falke",
   "date": "2026-12-11",
   "dry_run": false,
-  "starts": [],
+  "starts": [
+    "06:59:47"
+  ],
   "decisions": [
     {
       "time": "05:58",
       "symbol": "-",
       "action": "Kontrolle",
       "reason": "Konto ist leer: keine offenen Positionen"
+    },
+    {
+      "time": "06:59",
+      "symbol": "-",
+      "action": "warte",
+      "reason": "Boerse oeffnet um 09:30"
+    },
+    {
+      "time": "09:45",
+      "symbol": "PEP",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:46",
+      "symbol": "LLY",
+      "action": "Order gesendet",
+      "reason": "KAUF 1 x LLY, Limit 1378.61, Stop 1369.80, Ziel 1396.23, Risiko 8.81 $ = 0.09 % | Spanne 1362.55-1377.04 | kein Filter"
+    },
+    {
+      "time": "09:48",
+      "symbol": "ABBV",
+      "action": "Order gesendet",
+      "reason": "KAUF 8 x ABBV, Limit 294.59, Stop 293.31, Ziel 297.15, Risiko 10.24 $ = 0.10 % | Spanne 292.40-294.22 | kein Filter"
+    },
+    {
+      "time": "09:48",
+      "symbol": "UNH",
+      "action": "kein Trade",
+      "reason": "Signal, aber: schon 2 Trades heute"
+    },
+    {
+      "time": "09:49",
+      "symbol": "-",
+      "action": "kein neuer Trade",
+      "reason": "schon 2 Trades heute"
     }
   ],
   "warnings": [],
@@ -19,18 +57,49 @@
     "last_entry": "11:30:00",
     "flatten": "15:50:00"
   },
-  "flatten": {
-    "check_after_close": "05:58",
-    "positions_left": [],
-    "konto_leer": true
-  },
   "equity_start": 9972.13,
-  "equity": 9972.13,
-  "pnl_day_usd": 0.0,
-  "pnl_day_pct": 0.0,
+  "equity": 9966.59,
+  "pnl_day_usd": -5.54,
+  "pnl_day_pct": -0.056,
   "peak_equity": 10000.0,
   "notbremse": false,
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "ABBV",
+      "side": "long",
+      "qty": 8.0,
+      "entry": 294.5,
+      "stop": 293.31,
+      "target": 297.15,
+      "exit": 293.19,
+      "exit_reason": "Stop",
+      "pnl_usd": -10.48,
+      "r": -1.101,
+      "status": "geschlossen",
+      "entry_time": "2026-12-11 14:49:06.913923+00:00",
+      "exit_time": "2026-12-11 14:55:06.031529+00:00"
+    },
+    {
+      "symbol": "LLY",
+      "side": "long",
+      "qty": 1.0,
+      "entry": 1378.6,
+      "stop": 1369.8,
+      "target": 1396.23,
+      "exit": null,
+      "exit_reason": null,
+      "pnl_usd": 0.0,
+      "r": 0.0,
+      "status": "offen",
+      "entry_time": "2026-12-11 14:46:34.808939+00:00",
+      "exit_time": null
+    }
+  ],
   "dry_run_orders": [],
-  "tried": []
+  "tried": [
+    "ABBV",
+    "LLY",
+    "PEP",
+    "UNH"
+  ]
 }
