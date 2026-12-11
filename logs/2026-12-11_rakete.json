@@ -2,13 +2,615 @@
   "bot": "rakete",
   "date": "2026-12-11",
   "dry_run": false,
-  "starts": [],
+  "starts": [
+    "06:59:44"
+  ],
   "decisions": [
     {
       "time": "05:58",
       "symbol": "-",
       "action": "Kontrolle",
       "reason": "Konto ist leer: keine offenen Positionen"
+    },
+    {
+      "time": "06:59",
+      "symbol": "-",
+      "action": "warte",
+      "reason": "Boerse oeffnet um 09:30"
+    },
+    {
+      "time": "09:35",
+      "symbol": "-",
+      "action": "Vortagesdaten geladen",
+      "reason": "fuer 100 von 100 Aktien"
+    },
+    {
+      "time": "09:35",
+      "symbol": "AAPL",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.1 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ABNB",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 0.6x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ADBE",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.8 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ADI",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.1 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "AFRM",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 1.2x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ALNY",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.6 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "AMAT",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.7 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "AMD",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "AMGN",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "AMZN",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.4 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ANET",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.6 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "APH",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "APP",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 2.0x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ARM",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.5 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ASML",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.4 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "AVGO",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 1.6x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "AXON",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 0.7x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "BKNG",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.9 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "CCJ",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.1 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "CDNS",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.0 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "CEG",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.6 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "CELH",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 0.9x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "COIN",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.4 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "COST",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.3 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "CPRT",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "CRWD",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.4 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "CTAS",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "CVNA",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 0.5x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "DASH",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.8 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "DDOG",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "DECK",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.7 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "DT",
+      "action": "kein Trade",
+      "reason": "Spanne nur 0.17 % breit (mind. 0.3 %)"
+    },
+    {
+      "time": "09:35",
+      "symbol": "DUOL",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "DXCM",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ETN",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "FTNT",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.0 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "GEV",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.1 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "GILD",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.3 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "GOOGL",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 0.9x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "HOOD",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 0.8x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "HUBS",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "IDXX",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "INTC",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.9 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "INTU",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.5 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ISRG",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.4 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "KLAC",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 1.2x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "LRCX",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.1 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "LULU",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "MAR",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "MDB",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.6 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "MELI",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.6 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "META",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 1.4x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "MPWR",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.7 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "MRVL",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.4 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "MSFT",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "MU",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 0.7x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "NFLX",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "NOW",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.0 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "NU",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.5 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "NVDA",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.1 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "NXPI",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.7 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ON",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.9 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ONON",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.3 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ORLY",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "PANW",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "PAYX",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.4 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "PINS",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.3 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "PLTR",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.6 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "PODD",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "PWR",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.3 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "PYPL",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.1 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "QCOM",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.9 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "RBLX",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 1.6x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "RDDT",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ROST",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "SE",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.9 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "SHOP",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.3 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "SMCI",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "SNOW",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "SNPS",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.7 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "SOFI",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.4 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "SPOT",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "TEAM",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "TOST",
+      "action": "kein Trade",
+      "reason": "Spanne nur 0.17 % breit (mind. 0.3 %)"
+    },
+    {
+      "time": "09:35",
+      "symbol": "TSLA",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.6 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "TT",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.3 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "TTD",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.3 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "TWLO",
+      "action": "kein Trade",
+      "reason": "Kursluecke -1.1 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "TXN",
+      "action": "kein Trade",
+      "reason": "Kursluecke +1.0 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "UBER",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.8 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "URI",
+      "action": "kein Trade",
+      "reason": "Kursluecke -0.2 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "VRT",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.4 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "VRTX",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:35",
+      "symbol": "VST",
+      "action": "kein Trade",
+      "reason": "rel. Volumen 0.5x kleiner als 2.0x"
+    },
+    {
+      "time": "09:35",
+      "symbol": "WDAY",
+      "action": "kein Trade",
+      "reason": "Kursluecke +0.0 % kleiner als 2.0 %"
+    },
+    {
+      "time": "09:35",
+      "symbol": "ZS",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:41",
+      "symbol": "FICO",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
+    },
+    {
+      "time": "09:42",
+      "symbol": "REGN",
+      "action": "kein Trade",
+      "reason": "zu wenig Kursdaten in der Eroeffnungsspanne"
     }
   ],
   "warnings": [],
@@ -19,11 +621,6 @@
     "last_entry": "11:30:00",
     "flatten": "15:50:00"
   },
-  "flatten": {
-    "check_after_close": "05:58",
-    "positions_left": [],
-    "konto_leer": true
-  },
   "equity_start": 9936.91,
   "equity": 9936.91,
   "pnl_day_usd": 0.0,
@@ -32,5 +629,104 @@
   "notbremse": false,
   "trades": [],
   "dry_run_orders": [],
-  "tried": []
+  "tried": [
+    "AAPL",
+    "ABNB",
+    "ADBE",
+    "ADI",
+    "AFRM",
+    "ALNY",
+    "AMAT",
+    "AMD",
+    "AMGN",
+    "AMZN",
+    "ANET",
+    "APH",
+    "APP",
+    "ARM",
+    "ASML",
+    "AVGO",
+    "AXON",
+    "BKNG",
+    "CCJ",
+    "CDNS",
+    "CEG",
+    "CELH",
+    "COIN",
+    "COST",
+    "CPRT",
+    "CRWD",
+    "CTAS",
+    "CVNA",
+    "DASH",
+    "DDOG",
+    "DECK",
+    "DT",
+    "DUOL",
+    "DXCM",
+    "ETN",
+    "FICO",
+    "FTNT",
+    "GEV",
+    "GILD",
+    "GOOGL",
+    "HOOD",
+    "HUBS",
+    "IDXX",
+    "INTC",
+    "INTU",
+    "ISRG",
+    "KLAC",
+    "LRCX",
+    "LULU",
+    "MAR",
+    "MDB",
+    "MELI",
+    "META",
+    "MPWR",
+    "MRVL",
+    "MSFT",
+    "MU",
+    "NFLX",
+    "NOW",
+    "NU",
+    "NVDA",
+    "NXPI",
+    "ON",
+    "ONON",
+    "ORLY",
+    "PANW",
+    "PAYX",
+    "PINS",
+    "PLTR",
+    "PODD",
+    "PWR",
+    "PYPL",
+    "QCOM",
+    "RBLX",
+    "RDDT",
+    "REGN",
+    "ROST",
+    "SE",
+    "SHOP",
+    "SMCI",
+    "SNOW",
+    "SNPS",
+    "SOFI",
+    "SPOT",
+    "TEAM",
+    "TOST",
+    "TSLA",
+    "TT",
+    "TTD",
+    "TWLO",
+    "TXN",
+    "UBER",
+    "URI",
+    "VRT",
+    "VRTX",
+    "VST",
+    "WDAY",
+    "ZS"
+  ]
 }
