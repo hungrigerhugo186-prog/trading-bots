@@ -1,0 +1,24 @@
+{
+  "bot": "rakete",
+  "date": "2026-12-12",
+  "dry_run": false,
+  "starts": [],
+  "decisions": [
+    {
+      "time": "01:11",
+      "symbol": "-",
+      "action": "kein Handel",
+      "reason": "heute ist kein US-Handelstag"
+    }
+  ],
+  "warnings": [],
+  "equity_start": 0.0,
+  "equity": 0.0,
+  "pnl_day_usd": 0.0,
+  "pnl_day_pct": 0.0,
+  "peak_equity": 0.0,
+  "notbremse": false,
+  "trades": [],
+  "dry_run_orders": [],
+  "tried": []
+}
