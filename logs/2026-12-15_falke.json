@@ -1,0 +1,68 @@
+{
+  "bot": "falke",
+  "date": "2026-12-15",
+  "dry_run": false,
+  "starts": [],
+  "decisions": [],
+  "warnings": [
+    {
+      "time": "10:31",
+      "text": "NACH BOERSENSCHLUSS NOCH OFFEN: CVX, LLY"
+    }
+  ],
+  "session": {
+    "open": "09:30:00",
+    "close": "16:00:00",
+    "range_end": "09:45:00",
+    "last_entry": "11:30:00",
+    "flatten": "15:50:00"
+  },
+  "flatten": {
+    "check_after_close": "10:31",
+    "positions_left": [
+      "CVX",
+      "LLY"
+    ],
+    "konto_leer": false
+  },
+  "equity_start": 9946.34,
+  "equity": 9921.71,
+  "pnl_day_usd": -24.63,
+  "pnl_day_pct": -0.248,
+  "peak_equity": 10000.0,
+  "notbremse": false,
+  "trades": [
+    {
+      "symbol": "CVX",
+      "side": "long",
+      "qty": 12.0,
+      "entry": 195.77,
+      "stop": 194.62,
+      "target": 198.58,
+      "exit": null,
+      "exit_reason": null,
+      "pnl_usd": 0.0,
+      "r": 0.0,
+      "status": "offen",
+      "entry_time": "2026-12-15 14:47:07.014827+00:00",
+      "exit_time": null
+    },
+    {
+      "symbol": "XOM",
+      "side": "long",
+      "qty": 16.0,
+      "entry": 150.0875,
+      "stop": 149.51,
+      "target": 151.55,
+      "exit": 149.47,
+      "exit_reason": "Stop",
+      "pnl_usd": -9.88,
+      "r": -1.069,
+      "status": "geschlossen",
+      "entry_time": "2026-12-15 14:48:11.298766+00:00",
+      "exit_time": "2026-12-15 15:14:59.184440+00:00"
+    }
+  ],
+  "dry_run_orders": [],
+  "tried": []
+}
