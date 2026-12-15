@@ -2,8 +2,29 @@
   "bot": "rakete",
   "date": "2026-12-15",
   "dry_run": false,
-  "starts": [],
-  "decisions": [],
+  "starts": [
+    "11:08:19"
+  ],
+  "decisions": [
+    {
+      "time": "11:08",
+      "symbol": "-",
+      "action": "kein Trade",
+      "reason": "Bot wurde erst um 11:08 gestartet, die Eroeffnungsspanne (bis 09:35) ist verpasst - heute keine neuen Trades"
+    },
+    {
+      "time": "15:50",
+      "symbol": "-",
+      "action": "Zwangsschluss",
+      "reason": "alle Orders stornieren, alle Positionen schliessen"
+    },
+    {
+      "time": "15:50",
+      "symbol": "-",
+      "action": "Kontrolle",
+      "reason": "Konto ist leer: keine Positionen, keine offenen Orders"
+    }
+  ],
   "warnings": [
     {
       "time": "10:31",
@@ -17,18 +38,11 @@
     "last_entry": "11:30:00",
     "flatten": "15:50:00"
   },
-  "flatten": {
-    "check_after_close": "10:31",
-    "positions_left": [
-      "NET"
-    ],
-    "konto_leer": false
-  },
   "equity_start": 9936.91,
-  "equity": 9968.99,
-  "pnl_day_usd": 32.08,
-  "pnl_day_pct": 0.323,
-  "peak_equity": 10000.0,
+  "equity": 10000.07,
+  "pnl_day_usd": 63.16,
+  "pnl_day_pct": 0.636,
+  "peak_equity": 10036.97,
   "notbremse": false,
   "trades": [
     {
@@ -38,15 +52,24 @@
       "entry": 329.534,
       "stop": 313.69,
       "target": 364.33,
-      "exit": null,
-      "exit_reason": null,
-      "pnl_usd": 0.0,
-      "r": 0.0,
-      "status": "offen",
+      "exit": 342.166,
+      "exit_reason": "Zwangsschluss",
+      "pnl_usd": 63.16,
+      "r": 0.797,
+      "status": "geschlossen",
       "entry_time": "2026-12-15 14:51:08.708234+00:00",
-      "exit_time": null
+      "exit_time": "2026-12-15 20:51:04.073050+00:00"
     }
   ],
   "dry_run_orders": [],
-  "tried": []
+  "tried": [],
+  "flatten": {
+    "time": "15:50",
+    "dry_run": false,
+    "positions_left": [],
+    "open_orders_left": 0,
+    "konto_leer": true
+  },
+  "spy_prev_close": 697.4,
+  "spy_close": 690.86
 }
