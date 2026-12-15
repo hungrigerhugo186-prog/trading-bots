@@ -2,8 +2,29 @@
   "bot": "falke",
   "date": "2026-12-15",
   "dry_run": false,
-  "starts": [],
-  "decisions": [],
+  "starts": [
+    "11:08:21"
+  ],
+  "decisions": [
+    {
+      "time": "11:08",
+      "symbol": "-",
+      "action": "kein Trade",
+      "reason": "Bot wurde erst um 11:08 gestartet, die Eroeffnungsspanne (bis 09:45) ist verpasst - heute keine neuen Trades"
+    },
+    {
+      "time": "15:50",
+      "symbol": "-",
+      "action": "Zwangsschluss",
+      "reason": "alle Orders stornieren, alle Positionen schliessen"
+    },
+    {
+      "time": "15:50",
+      "symbol": "-",
+      "action": "Kontrolle",
+      "reason": "Konto ist leer: keine Positionen, keine offenen Orders"
+    }
+  ],
   "warnings": [
     {
       "time": "10:31",
@@ -17,18 +38,10 @@
     "last_entry": "11:30:00",
     "flatten": "15:50:00"
   },
-  "flatten": {
-    "check_after_close": "10:31",
-    "positions_left": [
-      "CVX",
-      "LLY"
-    ],
-    "konto_leer": false
-  },
   "equity_start": 9946.34,
-  "equity": 9921.71,
-  "pnl_day_usd": -24.63,
-  "pnl_day_pct": -0.248,
+  "equity": 9911.23,
+  "pnl_day_usd": -35.11,
+  "pnl_day_pct": -0.353,
   "peak_equity": 10000.0,
   "notbremse": false,
   "trades": [
@@ -39,13 +52,13 @@
       "entry": 195.77,
       "stop": 194.62,
       "target": 198.58,
-      "exit": null,
-      "exit_reason": null,
-      "pnl_usd": 0.0,
-      "r": 0.0,
-      "status": "offen",
+      "exit": 194.56,
+      "exit_reason": "Stop",
+      "pnl_usd": -14.52,
+      "r": -1.052,
+      "status": "geschlossen",
       "entry_time": "2026-12-15 14:47:07.014827+00:00",
-      "exit_time": null
+      "exit_time": "2026-12-15 15:40:54.218653+00:00"
     },
     {
       "symbol": "XOM",
@@ -64,5 +77,14 @@
     }
   ],
   "dry_run_orders": [],
-  "tried": []
+  "tried": [],
+  "flatten": {
+    "time": "15:50",
+    "dry_run": false,
+    "positions_left": [],
+    "open_orders_left": 0,
+    "konto_leer": true
+  },
+  "spy_prev_close": 697.4,
+  "spy_close": 691.49
 }
