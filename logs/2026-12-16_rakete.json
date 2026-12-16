@@ -3,7 +3,8 @@
   "date": "2026-12-16",
   "dry_run": false,
   "starts": [
-    "06:55:22"
+    "06:55:22",
+    "16:25:14"
   ],
   "decisions": [
     {
@@ -625,7 +626,12 @@
       "reason": "schon 4 Trades heute"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    {
+      "time": "16:25",
+      "text": "NACH BOERSENSCHLUSS NOCH OFFEN: QCOM"
+    }
+  ],
   "session": {
     "open": "09:30:00",
     "close": "16:00:00",
@@ -633,10 +639,17 @@
     "last_entry": "11:30:00",
     "flatten": "15:50:00"
   },
+  "flatten": {
+    "check_after_close": "16:25",
+    "positions_left": [
+      "QCOM"
+    ],
+    "konto_leer": false
+  },
   "equity_start": 10000.02,
-  "equity": 9903.92,
-  "pnl_day_usd": -96.1,
-  "pnl_day_pct": -0.961,
+  "equity": 10031.06,
+  "pnl_day_usd": 31.04,
+  "pnl_day_pct": 0.31,
   "peak_equity": 10036.97,
   "notbremse": false,
   "trades": [
@@ -677,13 +690,13 @@
       "entry": 153.1478,
       "stop": 150.61,
       "target": 158.47,
-      "exit": null,
-      "exit_reason": null,
-      "pnl_usd": 0.0,
-      "r": 0.0,
+      "exit": 158.5163,
+      "exit_reason": "Kursziel",
+      "pnl_usd": 85.9,
+      "r": 1.058,
       "status": "offen",
       "entry_time": "2026-12-16 15:10:11.269585+00:00",
-      "exit_time": null
+      "exit_time": "2026-12-16 20:56:44.901717+00:00"
     }
   ],
   "dry_run_orders": [],
