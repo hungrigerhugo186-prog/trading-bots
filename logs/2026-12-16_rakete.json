@@ -4,7 +4,8 @@
   "dry_run": false,
   "starts": [
     "06:55:22",
-    "16:25:14"
+    "16:25:14",
+    "16:25:49"
   ],
   "decisions": [
     {
@@ -627,6 +628,10 @@
     }
   ],
   "warnings": [
+    {
+      "time": "16:25",
+      "text": "NACH BOERSENSCHLUSS NOCH OFFEN: QCOM"
+    },
     {
       "time": "16:25",
       "text": "NACH BOERSENSCHLUSS NOCH OFFEN: QCOM"
