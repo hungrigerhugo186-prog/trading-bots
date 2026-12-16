@@ -1,0 +1,21 @@
+{
+  "bot": "fels",
+  "date": "2026-12-16",
+  "dry_run": false,
+  "actions": [
+    "Marktfilter: SPY unter 200-Tage-Linie, keine neuen Kaeufe"
+  ],
+  "orders": [],
+  "candidates": [],
+  "warnings": [],
+  "symbols_loaded": 81,
+  "symbols_fresh": 0,
+  "trades": [],
+  "spy_prev_close": 697.4,
+  "spy_close": 688.52,
+  "equity": 9915.18,
+  "cash_after_orders": 9915.18,
+  "drawdown_pct": 1.35,
+  "market_ok": false,
+  "positions": []
+}
