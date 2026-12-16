@@ -2,13 +2,75 @@
   "bot": "falke",
   "date": "2026-12-16",
   "dry_run": false,
-  "starts": [],
+  "starts": [
+    "06:55:09"
+  ],
   "decisions": [
     {
       "time": "04:32",
       "symbol": "-",
       "action": "Kontrolle",
       "reason": "Konto ist leer: keine offenen Positionen"
+    },
+    {
+      "time": "06:55",
+      "symbol": "-",
+      "action": "warte",
+      "reason": "Boerse oeffnet um 09:30"
+    },
+    {
+      "time": "09:45",
+      "symbol": "SPY",
+      "action": "kein Trade",
+      "reason": "Spanne nur 0.20 % breit (mind. 0.3 %)"
+    },
+    {
+      "time": "09:46",
+      "symbol": "HD",
+      "action": "Order gesendet",
+      "reason": "KAUF 7 x HD, Limit 329.18, Stop 327.30, Ziel 332.94, Risiko 13.16 $ = 0.13 % | Spanne 326.45-328.15 | kein Filter"
+    },
+    {
+      "time": "09:46",
+      "symbol": "JNJ",
+      "action": "Order gesendet",
+      "reason": "KAUF 9 x JNJ, Limit 253.93, Stop 252.44, Ziel 256.91, Risiko 13.41 $ = 0.14 % | Spanne 251.37-253.51 | kein Filter"
+    },
+    {
+      "time": "09:46",
+      "symbol": "MA",
+      "action": "kein Trade",
+      "reason": "Signal, aber: schon 2 Trades heute"
+    },
+    {
+      "time": "09:46",
+      "symbol": "NFLX",
+      "action": "kein Trade",
+      "reason": "Signal, aber: schon 2 Trades heute"
+    },
+    {
+      "time": "09:46",
+      "symbol": "PG",
+      "action": "kein Trade",
+      "reason": "Signal, aber: schon 2 Trades heute"
+    },
+    {
+      "time": "09:46",
+      "symbol": "V",
+      "action": "kein Trade",
+      "reason": "Signal, aber: schon 2 Trades heute"
+    },
+    {
+      "time": "09:46",
+      "symbol": "WMT",
+      "action": "kein Trade",
+      "reason": "Signal, aber: schon 2 Trades heute"
+    },
+    {
+      "time": "09:47",
+      "symbol": "-",
+      "action": "kein neuer Trade",
+      "reason": "schon 2 Trades heute"
     }
   ],
   "warnings": [],
@@ -19,18 +81,53 @@
     "last_entry": "11:30:00",
     "flatten": "15:50:00"
   },
-  "flatten": {
-    "check_after_close": "04:32",
-    "positions_left": [],
-    "konto_leer": true
-  },
   "equity_start": 9911.09,
-  "equity": 9911.09,
-  "pnl_day_usd": 0.0,
-  "pnl_day_pct": 0.0,
+  "equity": 9903.71,
+  "pnl_day_usd": -7.38,
+  "pnl_day_pct": -0.074,
   "peak_equity": 10000.0,
   "notbremse": false,
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "HD",
+      "side": "long",
+      "qty": 7.0,
+      "entry": 328.83,
+      "stop": 327.3,
+      "target": 332.94,
+      "exit": 327.17,
+      "exit_reason": "Stop",
+      "pnl_usd": -11.62,
+      "r": -1.085,
+      "status": "geschlossen",
+      "entry_time": "2026-12-16 14:46:07.233656+00:00",
+      "exit_time": "2026-12-16 14:48:01.689470+00:00"
+    },
+    {
+      "symbol": "JNJ",
+      "side": "long",
+      "qty": 9.0,
+      "entry": 253.8589,
+      "stop": 252.44,
+      "target": 256.91,
+      "exit": null,
+      "exit_reason": null,
+      "pnl_usd": 0.0,
+      "r": 0.0,
+      "status": "offen",
+      "entry_time": "2026-12-16 14:46:11.767260+00:00",
+      "exit_time": null
+    }
+  ],
   "dry_run_orders": [],
-  "tried": []
+  "tried": [
+    "HD",
+    "JNJ",
+    "MA",
+    "NFLX",
+    "PG",
+    "SPY",
+    "V",
+    "WMT"
+  ]
 }
