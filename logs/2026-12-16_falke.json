@@ -3,7 +3,8 @@
   "date": "2026-12-16",
   "dry_run": false,
   "starts": [
-    "06:55:09"
+    "06:55:09",
+    "16:25:28"
   ],
   "decisions": [
     {
@@ -73,7 +74,12 @@
       "reason": "schon 2 Trades heute"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    {
+      "time": "16:25",
+      "text": "NACH BOERSENSCHLUSS NOCH OFFEN: JNJ"
+    }
+  ],
   "session": {
     "open": "09:30:00",
     "close": "16:00:00",
@@ -81,10 +87,17 @@
     "last_entry": "11:30:00",
     "flatten": "15:50:00"
   },
+  "flatten": {
+    "check_after_close": "16:25",
+    "positions_left": [
+      "JNJ"
+    ],
+    "konto_leer": false
+  },
   "equity_start": 9911.09,
-  "equity": 9903.71,
-  "pnl_day_usd": -7.38,
-  "pnl_day_pct": -0.074,
+  "equity": 9896.24,
+  "pnl_day_usd": -14.85,
+  "pnl_day_pct": -0.15,
   "peak_equity": 10000.0,
   "notbremse": false,
   "trades": [
