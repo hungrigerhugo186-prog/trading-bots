@@ -3,7 +3,8 @@
   "date": "2026-12-17",
   "dry_run": false,
   "starts": [
-    "13:05:00"
+    "13:05:00",
+    "13:05:31"
   ],
   "decisions": [
     {
@@ -11,6 +12,18 @@
       "symbol": "-",
       "action": "Lauf endet",
       "reason": "planmaessig um 12:00, der naechste Job uebernimmt"
+    },
+    {
+      "time": "15:50",
+      "symbol": "-",
+      "action": "Zwangsschluss",
+      "reason": "alle Orders stornieren, alle Positionen schliessen"
+    },
+    {
+      "time": "15:50",
+      "symbol": "-",
+      "action": "Kontrolle",
+      "reason": "Konto ist leer: keine Positionen, keine offenen Orders"
     }
   ],
   "warnings": [
@@ -27,12 +40,21 @@
     "flatten": "15:50:00"
   },
   "equity_start": 10034.07,
-  "equity": 10185.11,
-  "pnl_day_usd": 151.04,
-  "pnl_day_pct": 1.505,
-  "peak_equity": 10185.11,
+  "equity": 10171.68,
+  "pnl_day_usd": 137.61,
+  "pnl_day_pct": 1.371,
+  "peak_equity": 10189.83,
   "notbremse": false,
   "trades": [],
   "dry_run_orders": [],
-  "tried": []
+  "tried": [],
+  "flatten": {
+    "time": "15:50",
+    "dry_run": false,
+    "positions_left": [],
+    "open_orders_left": 0,
+    "konto_leer": true
+  },
+  "spy_prev_close": 696.11,
+  "spy_close": 717.41
 }
