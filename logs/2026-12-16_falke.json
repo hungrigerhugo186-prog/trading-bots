@@ -83,6 +83,10 @@
     {
       "time": "16:25",
       "text": "NACH BOERSENSCHLUSS NOCH OFFEN: JNJ"
+    },
+    {
+      "time": "20:50",
+      "text": "NACH BOERSENSCHLUSS NOCH OFFEN: JNJ"
     }
   ],
   "session": {
@@ -93,16 +97,16 @@
     "flatten": "15:50:00"
   },
   "flatten": {
-    "check_after_close": "16:25",
+    "check_after_close": "20:50",
     "positions_left": [
       "JNJ"
     ],
     "konto_leer": false
   },
   "equity_start": 9911.09,
-  "equity": 9896.24,
-  "pnl_day_usd": -14.85,
-  "pnl_day_pct": -0.15,
+  "equity": 9895.07,
+  "pnl_day_usd": -16.02,
+  "pnl_day_pct": -0.162,
   "peak_equity": 10000.0,
   "notbremse": false,
   "trades": [

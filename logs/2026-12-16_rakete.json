@@ -635,6 +635,10 @@
     {
       "time": "16:25",
       "text": "NACH BOERSENSCHLUSS NOCH OFFEN: QCOM"
+    },
+    {
+      "time": "20:50",
+      "text": "NACH BOERSENSCHLUSS NOCH OFFEN: QCOM"
     }
   ],
   "session": {
@@ -645,17 +649,17 @@
     "flatten": "15:50:00"
   },
   "flatten": {
-    "check_after_close": "16:25",
+    "check_after_close": "20:50",
     "positions_left": [
       "QCOM"
     ],
     "konto_leer": false
   },
   "equity_start": 10000.02,
-  "equity": 10031.06,
-  "pnl_day_usd": 31.04,
-  "pnl_day_pct": 0.31,
-  "peak_equity": 10036.97,
+  "equity": 10045.46,
+  "pnl_day_usd": 45.44,
+  "pnl_day_pct": 0.454,
+  "peak_equity": 10045.46,
   "notbremse": false,
   "trades": [
     {

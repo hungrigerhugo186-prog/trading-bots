@@ -6,13 +6,23 @@
     "Marktfilter: SPY unter 200-Tage-Linie, keine neuen Kaeufe"
   ],
   "orders": [],
-  "candidates": [],
+  "candidates": [
+    {
+      "symbol": "TMO",
+      "close": 698.11,
+      "atr": 17.74,
+      "stop": 671.5,
+      "target": 751.32,
+      "score": 0.51,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
   "warnings": [],
   "symbols_loaded": 81,
-  "symbols_fresh": 0,
+  "symbols_fresh": 80,
   "trades": [],
-  "spy_prev_close": 697.4,
-  "spy_close": 688.52,
+  "spy_prev_close": 688.52,
+  "spy_close": 696.11,
   "equity": 9915.18,
   "cash_after_orders": 9915.18,
   "drawdown_pct": 1.35,
