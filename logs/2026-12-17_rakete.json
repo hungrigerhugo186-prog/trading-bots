@@ -1,0 +1,38 @@
+{
+  "bot": "rakete",
+  "date": "2026-12-17",
+  "dry_run": false,
+  "starts": [
+    "13:05:00"
+  ],
+  "decisions": [
+    {
+      "time": "13:05",
+      "symbol": "-",
+      "action": "Lauf endet",
+      "reason": "planmaessig um 12:00, der naechste Job uebernimmt"
+    }
+  ],
+  "warnings": [
+    {
+      "time": "13:05",
+      "text": "QCOM: 16 Aktien OHNE Stop-Order gefunden - lege sofort einen Stop bei 163.32 an."
+    }
+  ],
+  "session": {
+    "open": "09:30:00",
+    "close": "16:00:00",
+    "range_end": "09:35:00",
+    "last_entry": "11:30:00",
+    "flatten": "15:50:00"
+  },
+  "equity_start": 10034.07,
+  "equity": 10185.11,
+  "pnl_day_usd": 151.04,
+  "pnl_day_pct": 1.505,
+  "peak_equity": 10185.11,
+  "notbremse": false,
+  "trades": [],
+  "dry_run_orders": [],
+  "tried": []
+}
