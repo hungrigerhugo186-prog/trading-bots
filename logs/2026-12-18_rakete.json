@@ -1,0 +1,33 @@
+{
+  "bot": "rakete",
+  "date": "2026-12-18",
+  "dry_run": false,
+  "starts": [
+    "12:54:25"
+  ],
+  "decisions": [
+    {
+      "time": "12:54",
+      "symbol": "-",
+      "action": "Lauf endet",
+      "reason": "planmaessig um 12:00, der naechste Job uebernimmt"
+    }
+  ],
+  "warnings": [],
+  "session": {
+    "open": "09:30:00",
+    "close": "16:00:00",
+    "range_end": "09:35:00",
+    "last_entry": "11:30:00",
+    "flatten": "15:50:00"
+  },
+  "equity_start": 10171.61,
+  "equity": 10171.61,
+  "pnl_day_usd": 0.0,
+  "pnl_day_pct": 0.0,
+  "peak_equity": 10189.83,
+  "notbremse": false,
+  "trades": [],
+  "dry_run_orders": [],
+  "tried": []
+}
