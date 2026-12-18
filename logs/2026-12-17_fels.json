@@ -1,0 +1,40 @@
+{
+  "bot": "fels",
+  "date": "2026-12-17",
+  "dry_run": false,
+  "actions": [
+    "Marktfilter: SPY unter 200-Tage-Linie, keine neuen Kaeufe"
+  ],
+  "orders": [],
+  "candidates": [
+    {
+      "symbol": "TMO",
+      "close": 712.1,
+      "atr": 17.92,
+      "stop": 685.21,
+      "target": 765.87,
+      "score": 0.53,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "AMGN",
+      "close": 472.05,
+      "atr": 10.66,
+      "stop": 456.05,
+      "target": 504.04,
+      "score": 0.42,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "warnings": [],
+  "symbols_loaded": 81,
+  "symbols_fresh": 80,
+  "trades": [],
+  "spy_prev_close": 696.11,
+  "spy_close": 719.07,
+  "equity": 9915.18,
+  "cash_after_orders": 9915.18,
+  "drawdown_pct": 1.35,
+  "market_ok": false,
+  "positions": []
+}
