@@ -1,0 +1,85 @@
+{
+  "bot": "fels",
+  "date": "2026-12-21",
+  "dry_run": false,
+  "actions": [
+    "Marktfilter: SPY unter 200-Tage-Linie, keine neuen Kaeufe"
+  ],
+  "orders": [],
+  "candidates": [
+    {
+      "symbol": "ICE",
+      "close": 177.47,
+      "atr": 3.16,
+      "stop": 172.73,
+      "target": 186.95,
+      "score": 0.34,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "V",
+      "close": 432.81,
+      "atr": 7.46,
+      "stop": 421.62,
+      "target": 455.18,
+      "score": 0.32,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "DIS",
+      "close": 130.73,
+      "atr": 2.52,
+      "stop": 126.95,
+      "target": 138.3,
+      "score": 0.28,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "SPGI",
+      "close": 465.61,
+      "atr": 10.73,
+      "stop": 449.52,
+      "target": 497.79,
+      "score": 0.24,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "LMT",
+      "close": 610.15,
+      "atr": 12.75,
+      "stop": 591.02,
+      "target": 648.41,
+      "score": 0.23,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "RTX",
+      "close": 205.51,
+      "atr": 3.93,
+      "stop": 199.62,
+      "target": 217.29,
+      "score": 0.11,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "UPS",
+      "close": 112.34,
+      "atr": 2.7,
+      "stop": 108.29,
+      "target": 120.44,
+      "score": 0.09,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "warnings": [],
+  "symbols_loaded": 81,
+  "symbols_fresh": 80,
+  "trades": [],
+  "spy_prev_close": 727.31,
+  "spy_close": 731.55,
+  "equity": 9915.18,
+  "cash_after_orders": 9915.18,
+  "drawdown_pct": 1.35,
+  "market_ok": false,
+  "positions": []
+}
