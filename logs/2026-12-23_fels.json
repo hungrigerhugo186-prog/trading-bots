@@ -1,0 +1,95 @@
+{
+  "bot": "fels",
+  "date": "2026-12-23",
+  "dry_run": false,
+  "actions": [],
+  "orders": [
+    {
+      "symbol": "ICE",
+      "qty": 11,
+      "limit": 181.07,
+      "stop": 175.76,
+      "target": 188.99,
+      "risk_usd": 48.53,
+      "crv": 2.0,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "CME",
+      "qty": 6,
+      "limit": 321.27,
+      "stop": 312.92,
+      "target": 333.19,
+      "risk_usd": 40.55,
+      "crv": 2.0,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "ICE",
+      "close": 180.17,
+      "atr": 2.94,
+      "stop": 175.76,
+      "target": 188.99,
+      "score": 0.46,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "CME",
+      "close": 319.68,
+      "atr": 4.51,
+      "stop": 312.92,
+      "target": 333.19,
+      "score": 0.43,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "MA",
+      "close": 673.11,
+      "atr": 10.87,
+      "stop": 656.8,
+      "target": 705.72,
+      "score": 0.38,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "AMGN",
+      "close": 473.79,
+      "atr": 9.79,
+      "stop": 459.1,
+      "target": 503.17,
+      "score": 0.36,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "PG",
+      "close": 175.16,
+      "atr": 2.4,
+      "stop": 171.57,
+      "target": 182.35,
+      "score": 0.2,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "UPS",
+      "close": 113.97,
+      "atr": 2.47,
+      "stop": 110.26,
+      "target": 121.39,
+      "score": 0.08,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "warnings": [],
+  "symbols_loaded": 81,
+  "symbols_fresh": 80,
+  "trades": [],
+  "spy_prev_close": 728.62,
+  "spy_close": 734.48,
+  "equity": 9915.18,
+  "cash_after_orders": 5995.79,
+  "drawdown_pct": 1.35,
+  "market_ok": true,
+  "positions": []
+}
