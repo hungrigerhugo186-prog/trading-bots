@@ -3,7 +3,8 @@
   "date": "2026-12-24",
   "dry_run": false,
   "starts": [
-    "14:16:37"
+    "14:16:37",
+    "14:17:29"
   ],
   "decisions": [
     {
@@ -22,7 +23,7 @@
     "flatten": "12:50:00"
   },
   "flatten": {
-    "check_after_close": "14:16",
+    "check_after_close": "14:17",
     "positions_left": [],
     "konto_leer": true
   },
