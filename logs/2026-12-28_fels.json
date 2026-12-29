@@ -1,0 +1,88 @@
+{
+  "bot": "fels",
+  "date": "2026-12-28",
+  "dry_run": false,
+  "actions": [],
+  "orders": [
+    {
+      "symbol": "UPS",
+      "qty": 14,
+      "limit": 115.96,
+      "stop": 112.04,
+      "target": 122.06,
+      "risk_usd": 46.74,
+      "crv": 2.0,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "UPS",
+      "close": 115.38,
+      "atr": 2.23,
+      "stop": 112.04,
+      "target": 122.06,
+      "score": 0.1,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "WM",
+      "close": 243.03,
+      "atr": 3.15,
+      "stop": 238.3,
+      "target": 252.49,
+      "score": 0.1,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    },
+    {
+      "symbol": "SBUX",
+      "close": 107.88,
+      "atr": 2.23,
+      "stop": 104.54,
+      "target": 114.57,
+      "score": 0.05,
+      "reason": "Ruecksetzer an 20-Tage-Linie im Aufwaertstrend"
+    }
+  ],
+  "warnings": [
+    "ADP hat KEINEN Stop-Loss - bitte pruefen",
+    "AMGN hat KEINEN Stop-Loss - bitte pruefen",
+    "CME hat KEINEN Stop-Loss - bitte pruefen",
+    "ICE hat KEINEN Stop-Loss - bitte pruefen"
+  ],
+  "symbols_loaded": 81,
+  "symbols_fresh": 80,
+  "trades": [],
+  "spy_prev_close": 740.08,
+  "spy_close": 738.63,
+  "equity": 9919.68,
+  "cash_after_orders": 1345.9,
+  "drawdown_pct": 1.3,
+  "market_ok": true,
+  "positions": [
+    {
+      "symbol": "ADP",
+      "qty": 5.0,
+      "entry": 318.994,
+      "pl_usd": 1.03
+    },
+    {
+      "symbol": "AMGN",
+      "qty": 3.0,
+      "entry": 477.59,
+      "pl_usd": -10.29
+    },
+    {
+      "symbol": "CME",
+      "qty": 6.0,
+      "entry": 321.2,
+      "pl_usd": 2.22
+    },
+    {
+      "symbol": "ICE",
+      "qty": 11.0,
+      "entry": 180.99,
+      "pl_usd": 11.55
+    }
+  ]
+}
