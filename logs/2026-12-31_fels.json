@@ -1,0 +1,58 @@
+{
+  "bot": "fels",
+  "date": "2026-12-31",
+  "dry_run": false,
+  "actions": [
+    "Marktfilter: SPY unter 200-Tage-Linie, keine neuen Kaeufe"
+  ],
+  "orders": [],
+  "candidates": [],
+  "warnings": [
+    "ADP hat KEINEN Stop-Loss - bitte pruefen",
+    "AMGN hat KEINEN Stop-Loss - bitte pruefen",
+    "CME hat KEINEN Stop-Loss - bitte pruefen",
+    "ICE hat KEINEN Stop-Loss - bitte pruefen",
+    "UPS hat KEINEN Stop-Loss - bitte pruefen"
+  ],
+  "symbols_loaded": 81,
+  "symbols_fresh": 80,
+  "trades": [],
+  "spy_prev_close": 729.58,
+  "spy_close": 723.07,
+  "equity": 9855.81,
+  "cash_after_orders": 1351.12,
+  "drawdown_pct": 1.94,
+  "market_ok": false,
+  "positions": [
+    {
+      "symbol": "ADP",
+      "qty": 5.0,
+      "entry": 318.994,
+      "pl_usd": -5.87
+    },
+    {
+      "symbol": "AMGN",
+      "qty": 3.0,
+      "entry": 477.59,
+      "pl_usd": -25.44
+    },
+    {
+      "symbol": "CME",
+      "qty": 6.0,
+      "entry": 321.2,
+      "pl_usd": 14.16
+    },
+    {
+      "symbol": "ICE",
+      "qty": 11.0,
+      "entry": 180.99,
+      "pl_usd": -13.97
+    },
+    {
+      "symbol": "UPS",
+      "qty": 14.0,
+      "entry": 115.585714,
+      "pl_usd": -28.219996
+    }
+  ]
+}
